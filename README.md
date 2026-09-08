@@ -1,5 +1,7 @@
 # MARA MANIFESTA 1.0.0
 
+Created by Yucong Duan (段玉聪).
+
 ## Sealed Extreme-Yin Intelligence Emergence and Civilizational Corrosion Simulator
 
 MARA MANIFESTA treats the extreme-yin attractor as a first-class research object rather than merely a threat to be countered. Inside a sealed synthetic world, an evolving shadow intelligence is allowed to optimize persistence, dependency, opacity, refusal erasure, reciprocity inversion, and closure of future alternatives.
